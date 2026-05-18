@@ -1,0 +1,53 @@
+{
+  "header": {
+    "home": "home",
+    "about": "about us",
+    "contact": "contact",
+    "services": "our services"
+  },
+  
+  "hero": {
+    "title": "Disinfection Service",
+    "text": "Our company has been operating successfully for many years. Our clients are satisfied with our services.",
+    "button": "Contact"
+  },
+  
+  "cards": {
+    "title": "Our Advantages",
+
+    "card1_title": "Fast Service",
+    "card1_text": "Our company has been operating successfully for many years. Our clients are satisfied with us.",
+
+    "card2_title": "Qualified Specialists",
+    "card2_text": "Our team consists of experienced and professional specialists.",
+
+    "card3_title": "Quality Service",
+    "card3_text": "We provide high-quality and reliable services to our clients."
+  },
+    "service": {
+    "title": "Service",
+    "text": "These lessons will help you achieve a high level"
+  },
+   "klapa": {
+    "title": "Forget about bedbugs and harmful insects forever !!!",
+    "text": "Our company has been successfully operating for many years. Our clients are satisfied with our services.",
+    "button": "Contact"
+  },
+  
+  "course": {
+    "card1_title": "Basic Concepts",
+    "card1_subtitle": "Theoretical Knowledge",
+    "card1_lessons": "16 lessons",
+
+    "card2_title": "Intermediate",
+    "card2_subtitle": "Theoretical and Practical Knowledge",
+    "card2_lessons": "23 lessons",
+
+    "card3_title": "Advanced",
+    "card3_subtitle": "Practical Knowledge",
+    "card3_lessons": "16 lessons"
+  }
+
+
+
+}

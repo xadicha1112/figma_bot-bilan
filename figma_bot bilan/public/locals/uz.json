@@ -1,0 +1,50 @@
+{
+    "header":{
+     "home": "bosh sahifa",
+      "about": "biz haqimzda",
+       "contact": "aloqa",
+        "services": "xizmatlarmiz",
+        "button":"Kirish"
+    },
+     "hero": {
+    "title": "Dizenfeksiya xizmati",
+    "text": "Bizning ko'p yillardan beri o'z faoliyatini olib kelayotgan kompaniyamiz. Mijozlarimiz bizdan mamnun.",
+    "button": "Bog'lanish"
+  },
+    "cards": {
+    "title": "Afzalliklarimiz",
+
+    "card1_title": "Tezda xizmat ko‘rsatish",
+    "card1_text": "Bizning ko‘p yillardan beri o‘z faoliyatini olib kelayotgan kompaniyamiz. Mijozlarimiz bizdan mamnun.",
+
+    "card2_title": "Malakali mutaxassislar",
+    "card2_text": "Bizning jamoamiz tajribali va professional mutaxassislardan tashkil topgan.",
+
+    "card3_title": "Sifatli xizmat",
+    "card3_text": "Biz mijozlarga yuqori sifatli va ishonchli xizmat ko‘rsatamiz."
+  },
+    "service": {
+    "title": "Service",
+    "text": "Bu darsliklari sizning yuqori daraja olishingizga yordam beradi"
+  },
+    "klapa": {
+    "title": "Klapa va zararli hashorot endi yo‘q deb hisoblang !!!",
+    "text": "Bizning ko‘p yillardan beri o‘z faoliyatini olib kelayotgan kompaniyamiz. Mijozlarimiz bizdan mamnun.",
+    "button": "Bog‘lanish"
+  },
+
+  "course": {
+    "card1_title": "Boshlang‘ich tushunchalar",
+    "card1_subtitle": "Nazariy Bilimlar",
+    "card1_lessons": "16 dars",
+
+    "card2_title": "O‘rta",
+    "card2_subtitle": "Nazariy va Amaliy Bilimlar",
+    "card2_lessons": "23 dars",
+
+    "card3_title": "Yuqori",
+    "card3_subtitle": "Amaliy Bilimlar",
+    "card3_lessons": "16 dars"
+  }
+
+}
