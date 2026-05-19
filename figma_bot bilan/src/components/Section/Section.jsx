@@ -71,26 +71,54 @@ function Section (){
                       <div className="ser_cards">
                        <div className="ser_card">
         <h4>
-          Boshlang‘ich <br /> tushunchalar
-        </h4>
-        <h5>Nazariy Bilimlar</h5>
-        <p>16 dars</p>
-        <div className="logo blue">
-            <img src={res1} alt="" />
-        </div>
-      </div>
-      <div className="ser_card">
-        <h4>O‘rta</h4>
-        <h5>Nazariy Va Amaliy Bilimlar</h5>
-        <p>23 dars</p>
-        <div className="logo cyan">
-            <img src={res2} alt="" />
-        </div>
-      </div>
-      <div className="ser_card">
-        <h4>Yuqori</h4>
-        <h5>Amaliy Bilimlar</h5>
-        <p>16 dars</p>
+  {t("service_cards.card1_title")}
+</h4>
+
+<h5>
+  {t("service_cards.card1_text")}
+</h5>
+
+<p>
+  {t("service_cards.card1_lessons")}
+</p>
+
+<div className="logo blue">
+  <img src={res1} alt="" />
+</div>
+
+</div>
+
+<div className="ser_card">
+
+  <h4>
+    {t("service_cards.card2_title")}
+  </h4>
+
+  <h5>
+    {t("service_cards.card2_text")}
+  </h5>
+
+  <p>
+    {t("service_cards.card2_lessons")}
+  </p>
+
+  <div className="logo cyan">
+    <img src={res2} alt="" />
+  </div>
+
+</div>
+
+<div className="ser_card">
+  <h4>
+    {t("service_cards.card3_title")}
+  </h4>
+
+  <h5>
+    {t("service_cards.card3_text")}
+  </h5>
+  <p>
+    {t("service_cards.card3_lessons")}
+  </p>
         <div className="logo green">
             <img src={res3} alt="" />
         </div>
@@ -110,14 +138,13 @@ function Section (){
 
         <div className="right">
           <div className="icon"><img src={nik} alt="" /></div>
+      <h5>
+  {t("war.text")}
+</h5>
 
-          <h5>
-            Bizga kop yillardan beri
-            kompaniyamizga ishonch
-            bildirganlar talaygina
-          </h5>
-
-          <button>Boglanish</button>
+<button>
+  {t("war.button")}
+</button>
         </div>
       </div>
     </div>
@@ -127,17 +154,16 @@ function Section (){
                   <div className="container">
                     <div className="faq_container">
                       <div className="faq_title">
-                        <h4>FAQ</h4>
+                     <h4>{t("faq.title")}</h4>
                       </div>
                       <div className="faq_text">
-                        <h5>Kursdan nima topaman</h5>
+                    <h5>{t("faq.question1")}</h5>
                         <hr />
-                        <h5>Kursdan nima topaman</h5>
+                       <h5>{t("faq.question2")}</h5>
                         <hr />
-                        <h6>Kursdan nima topaman</h6>
+                       <h6>{t("faq.question3")}</h6>
                         
-                        <p>Bu bir nonti kaypiday kapy darsga qatnasha olmasangiz, darsdan 
-                          song guruhingizga zoom zapisi tashlab beriladi</p>
+                        <p>{t("faq.answer")}</p>
                         
                       </div>
                       <div className="faq_imge">
@@ -147,17 +173,7 @@ function Section (){
                       </div>
                     </div>
                   </div>
-          </div>
-
-                   <div className="malumot">
-                    <div className="container">
-                      <div className="malumot_container">
-                       
-                      </div>
-                  
-                
-                    </div>
-                   </div>
+          </div> 
 
         </>
     )

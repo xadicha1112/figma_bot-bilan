@@ -45,6 +45,54 @@
     "card3_title": "Yuqori",
     "card3_subtitle": "Amaliy Bilimlar",
     "card3_lessons": "16 dars"
+  },
+  
+  "service_cards": {
+    "card1_title": "Boshlang‘ich tushunchalar",
+    "card1_text": "Nazariy Bilimlar",
+    "card1_lessons": "16 dars",
+
+    "card2_title": "O‘rta",
+    "card2_text": "Nazariy va Amaliy Bilimlar",
+    "card2_lessons": "23 dars",
+
+    "card3_title": "Yuqori",
+    "card3_text": "Amaliy Bilimlar",
+    "card3_lessons": "16 dars"
+  },
+  
+  "war": {
+    "text": "Bizga ko‘p yillardan beri kompaniyamizga ishonch bildirganlar talaygina",
+    "button": "Bog‘lanish"
+  },
+    "faq": {
+    "title": "FAQ",
+
+    "question1": "Kursdan nima topaman",
+    "question2": "Kursdan nima topaman",
+    "question3": "Kursdan nima topaman",
+
+    "answer": "Bu bir nonti kayfiyatday gap. Agar darsga qatnasha olmasangiz, darsdan so‘ng guruhingizga zoom zapisi tashlab beriladi."
+  },
+  "footer": {
+    "title": "Ma'lumotingizni qoldiring",
+
+    "name_placeholder": "Ism",
+    "phone_placeholder": "+998",
+
+    "policy": "Maxfiylik siyosati",
+
+    "button": "Yozilish",
+
+    "text": "Bizga ko'p yillardan beri kompaniyamizga ishonch bildirganlar talaygina"
+  },
+  
+  "location": {
+    "address": "Toshkent shahri Yashnobod tumani Mo‘ljal Sergeli-4 bekat"
   }
+
+
+
+
 
 }

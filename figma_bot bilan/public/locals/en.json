@@ -46,7 +46,52 @@
     "card3_title": "Advanced",
     "card3_subtitle": "Practical Knowledge",
     "card3_lessons": "16 lessons"
+  },
+  
+  "service_cards": {
+    "card1_title": "Basic Concepts",
+    "card1_text": "Theoretical Knowledge",
+    "card1_lessons": "16 lessons",
+
+    "card2_title": "Intermediate",
+    "card2_text": "Theoretical and Practical Knowledge",
+    "card2_lessons": "23 lessons",
+
+    "card3_title": "Advanced",
+    "card3_text": "Practical Knowledge",
+    "card3_lessons": "16 lessons"
+  },
+    "war": {
+    "text": "Many people have trusted our company for many years",
+    "button": "Contact"
+  },
+    "faq": {
+    "title": "FAQ",
+
+    "question1": "What will I gain from the course?",
+    "question2": "What will I gain from the course?",
+    "question3": "What will I gain from the course?",
+
+    "answer": "If you cannot attend the lesson, the Zoom recording will be sent to your group after the class."
+  },
+    "footer": {
+    "title": "Leave your information",
+
+    "name_placeholder": "Name",
+    "phone_placeholder": "+998",
+
+    "policy": "Privacy Policy",
+
+    "button": "Register",
+
+    "text": "Many people have trusted our company for many years"
+  },
+  
+  "location": {
+    "address": "Tashkent city, Yashnobod district, landmark Sergeli-4 station"
   }
+
+
 
 
 

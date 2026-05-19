@@ -8,10 +8,17 @@ import tel from"./Footer.img/tel.png";
 import fac from "./Footer.img/fac.png";
 import ins from "./Footer.img/ins.png";
 import tgg from "./Footer.img/tgg.png";
+import { useTranslation } from "react-i18next";
 function Footer() {
+        const { t, i18n } = useTranslation();
+      
+        const handleChangeLanguage = (event) => {
+          i18n.changeLanguage(event.target.value);
+        };
 
   const sendMessage = async (event) => {
     event.preventDefault();
+
 
     const token = "8649589582:AAHf9jPmmhFOsDaBMvhxXrgsEspsKw-mRFk";
     const chat_id = "8082000060";
@@ -59,38 +66,37 @@ function Footer() {
         <div className="wrap_container">
 
           <div className="form-box">
+           <form >
+            <h3>{t("footer.title")}</h3>
 
-            <h3>Malumotingizni qoldiring</h3>
+<input
+  type="text"
+  placeholder={t("footer.name_placeholder")}
+/>
 
-            <form onSubmit={sendMessage}>
+<input
+  type="text"
+  placeholder={t("footer.phone_placeholder")}
+/>
 
-              <input
-                type="text"
-                id="text"
-                placeholder="Ism"
-                required
-              />
+<label className="check">
 
-              <input
-                type="text"
-                id="username"
-                placeholder="+998"
-                required
-              />
+  <input type="checkbox" />
 
-              <label className="check">
+  {t("footer.policy")}
 
-                <input type="checkbox" />
+</label>
 
-                Maxfiylik siyosati
+<button type="submit">
+  {t("footer.button")}
+</button>
 
-              </label>
+<h4>
+  {t("footer.text")}
+</h4>
+           </form>
 
-              <button type="submit">
-                Yozilish
-              </button>
-
-            </form>
+          
 
           </div>
 
@@ -122,11 +128,17 @@ function Footer() {
                    <div className="footr_img">
                     <img src={logo2} alt="" />
                    </div>
-                   <div className="footr_locs">
-                      <img className="footr_loc" src={locs} alt="" />
-                      <p>Toshkent shahri  Yashnabod tumani  Moljal Sergeli-4 bekat</p>
-                      <img className="footr_kors" src={kors} alt="" />
-                   </div>
+                <div className="footr_locs">
+
+  <img className="footr_loc" src={locs} alt="" />
+
+  <p>
+    {t("location.address")}
+  </p>
+
+  <img className="footr_kors" src={kors} alt="" />
+
+</div>
                     
               </div>
                <div className="footr_tel">

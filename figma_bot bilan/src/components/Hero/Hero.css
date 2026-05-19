@@ -73,3 +73,48 @@ border: none;
     left: 400px;
     bottom: 150px;
 }
+
+
+@media (max-width: 768px) {
+
+  .hero_container {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .hero_left,
+  .hero_right {
+    width: 100%;
+  }
+
+  .hero_left {
+    height: auto;
+  }
+
+  .hero_title {
+    width: 100%;
+    font-size: 36px;
+    line-height: 45px;
+  }
+
+  .hero_text {
+    width: 100%;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .hero_btn {
+    width: 100%;
+    max-width: 250px;
+    height: 42px;
+  }
+
+  .hero_quti3,
+  .hero_quti4,
+  .hero_quti5 {
+    position: static;
+    margin-top: 15px;
+  }
+}
