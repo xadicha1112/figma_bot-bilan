@@ -43,6 +43,7 @@ border: none;
 }
 .hero_right{
     width: 50%;
+     
 }
 .hero_left{
     width: 50%;
@@ -117,4 +118,16 @@ border: none;
     position: static;
     margin-top: 15px;
   }
+
+    .hero_right{
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .hero_right img{
+        width: 90%;
+        max-width: 300px;
+    }
+    
 }

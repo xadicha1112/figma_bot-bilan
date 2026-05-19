@@ -274,8 +274,11 @@ margin-top: 10px;
     text-align: center;
   }
 
-  .ins,
-  .tgg {
-    margin-left: 10px;
-  }
+    .footr_ins{
+        margin-left: 0;
+        margin-top: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
 }
